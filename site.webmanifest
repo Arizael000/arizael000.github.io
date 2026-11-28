@@ -1,0 +1,20 @@
+{
+  "name": "Arizael Garcia Capote Portfolio",
+  "short_name": "Arizael",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#457a7e",
+  "icons": [
+    {
+      "src": "/media/favicon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/media/favicon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
