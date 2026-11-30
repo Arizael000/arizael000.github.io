@@ -1,6 +1,18 @@
 document.addEventListener('DOMContentLoaded', function () {
   var cards = [
     {
+      title: 'PyNet',
+      group: 'Project',
+      badge: 'Desktop App',
+      img: 'media/projects/pynet1.webp',
+      imgHover: 'media/projects/pynet2.webp',
+      previewImages: ['media/projects/pynet1.webp', 'media/projects/pynet2.webp'],
+      previewDesc: 'A Windows desktop network monitor built with Python and PySide6.\n\nFeatures:\n• Manual ping with configurable count, timeout, packet size, and a real-time graph\n• Internet connection details, including latency, public IP, ISP, and DNS\n• LAN device discovery, traceroute, and port scanning\n• Wi-Fi radar with signal, channel, band, and vendor information\n• Live monitoring window and network troubleshooting tools',
+      tags: ['Python', 'PySide6', 'pyqtgraph', 'Scapy'],
+      link: 'https://github.com/Arizael000/pynet',
+      desc: 'Windows network monitor with live ping graphs, LAN discovery, traceroute, port scanning, Wi-Fi radar, and troubleshooting tools.'
+    },
+    {
       title: 'BlinkEyeTracker',
       group: 'Project',
       badge: 'Desktop App',
