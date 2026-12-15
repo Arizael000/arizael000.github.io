@@ -144,6 +144,10 @@ document.addEventListener('DOMContentLoaded', function () {
   var modalImg = modal && modal.querySelector('img');
   var modalCloseBtn = modal && modal.querySelector('.dash-modal-close');
   var mobilePreviewQuery = window.matchMedia('(max-width: 760px)');
+  var mobileProjectsLauncher = document.getElementById('mobileProjectsLauncher');
+  var projectsSection = document.getElementById('projects');
+  var mobileProjectsDialog = null;
+  var mobileProjectsScroll = null;
 
   // Preview panel state
   var previewState = {
@@ -273,6 +277,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
     // Create and append preview panel
     createPreviewPanel();
+    createMobileProjectsDialog();
   }
 
   // Dashboard modal functions
@@ -329,6 +334,89 @@ document.addEventListener('DOMContentLoaded', function () {
         if (clickedOutside) closePreview();
       });
     }
+  }
+
+  function createMobileProjectsDialog() {
+    mobileProjectsDialog = document.createElement('dialog');
+    mobileProjectsDialog.id = 'mobileProjectsDialog';
+    mobileProjectsDialog.className = 'mobile-projects-dialog';
+    mobileProjectsDialog.setAttribute('aria-labelledby', 'mobile-projects-title');
+    mobileProjectsDialog.innerHTML = '\
+      <header class="mobile-projects-header">\
+        <h2 id="mobile-projects-title">Projects &amp; Dashboards</h2>\
+        <button class="mobile-projects-close" type="button" aria-label="Close projects">\
+          <i class="bx bx-x" aria-hidden="true"></i>\
+        </button>\
+      </header>\
+      <div class="mobile-projects-scroll"></div>';
+    projectsSection.appendChild(mobileProjectsDialog);
+    mobileProjectsScroll = mobileProjectsDialog.querySelector('.mobile-projects-scroll');
+
+    var closeButton = mobileProjectsDialog.querySelector('.mobile-projects-close');
+    closeButton.addEventListener('click', closeMobileProjects);
+    mobileProjectsDialog.addEventListener('cancel', function (event) {
+      event.preventDefault();
+      closeMobileProjects();
+    });
+  }
+
+  function openMobileProjects() {
+    if (!mobileProjectsDialog || mobileProjectsDialog.open) return;
+
+    mobileProjectsScroll.appendChild(cardsScrollContainer);
+    projectsSection.classList.add('mobile-projects-open');
+    mobileProjectsLauncher.setAttribute('aria-expanded', 'true');
+    document.body.style.overflow = 'hidden';
+
+    Array.prototype.forEach.call(grid.children, function (card, index) {
+      card.style.setProperty('--mobile-card-index', index);
+    });
+
+    mobileProjectsDialog.showModal();
+    mobileProjectsScroll.scrollTop = 0;
+    mobileProjectsDialog.querySelector('.mobile-projects-close').focus({ preventScroll: true });
+  }
+
+  function closeMobileProjects() {
+    if (!mobileProjectsDialog || !mobileProjectsDialog.open) return;
+
+    var cards = Array.prototype.slice.call(grid.children);
+    var centerX = window.innerWidth / 2;
+    var centerY = window.innerHeight / 2;
+
+    cards.forEach(function (card, index) {
+      var rect = card.getBoundingClientRect();
+      var cardCenterX = rect.left + rect.width / 2;
+      var cardCenterY = rect.top + rect.height / 2;
+      var toX = centerX - cardCenterX;
+      var toY = centerY - cardCenterY;
+      card.style.setProperty('--spiral-x', toX + 'px');
+      card.style.setProperty('--spiral-y', toY + 'px');
+      card.style.setProperty('--spiral-mid-x', (toX * 0.58) + 'px');
+      card.style.setProperty('--spiral-mid-y', (toY * 0.58) + 'px');
+      card.style.setProperty('--mobile-card-index', cards.length - index - 1);
+    });
+
+    if (prefersReducedMotion) {
+      finishMobileProjectsClose();
+      return;
+    }
+
+    mobileProjectsDialog.classList.add('is-closing');
+    var maxDelay = Math.max(cards.length - 1, 0) * 35;
+    window.setTimeout(finishMobileProjectsClose, 620 + maxDelay);
+  }
+
+  function finishMobileProjectsClose() {
+    if (!mobileProjectsDialog) return;
+
+    mobileProjectsDialog.classList.remove('is-closing');
+    mobileProjectsDialog.close();
+    projectsLayout.insertBefore(cardsScrollContainer, previewState.previewPanel);
+    projectsSection.classList.remove('mobile-projects-open');
+    document.body.style.overflow = '';
+    mobileProjectsLauncher.setAttribute('aria-expanded', 'false');
+    mobileProjectsLauncher.focus({ preventScroll: true });
   }
 
   // FLIP animation helpers
@@ -629,6 +717,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
   function handlePreviewBreakpointChange() {
     if (previewState.isOpen) closePreview();
+    if (mobileProjectsDialog && mobileProjectsDialog.open) closeMobileProjects();
   }
 
   window.addEventListener('resize', function () {
@@ -754,5 +843,16 @@ document.addEventListener('DOMContentLoaded', function () {
   });
 
   render();
+  if (mobileProjectsLauncher) {
+    mobileProjectsLauncher.addEventListener('click', openMobileProjects);
+  }
+  if (projectsSection) {
+    var projectsTitle = projectsSection.querySelector('.section-title');
+    if (projectsTitle) {
+      projectsTitle.addEventListener('click', function () {
+        if (mobilePreviewQuery.matches) openMobileProjects();
+      });
+    }
+  }
   resumeAutoToggle();
 });

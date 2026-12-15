@@ -171,6 +171,11 @@ footer {
         align-items: center;
     }
 
+    .footer-social {
+        width: 100%;
+        min-width: 0;
+    }
+
     .footer-info p {
         max-width: 100%;
     }

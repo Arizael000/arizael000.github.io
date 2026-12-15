@@ -16,6 +16,11 @@
     box-sizing: border-box;
 }
 
+html {
+    text-size-adjust: 100%;
+    -webkit-text-size-adjust: 100%;
+}
+
 main.container {
     padding-left: 16px;
     padding-right: 16px;
@@ -363,7 +368,7 @@ html.dark-mode body {
     }
 
     body {
-        font-size: 16px;
+        font-size: 1rem;
     }
 
     .container,
@@ -458,6 +463,24 @@ html.dark-mode body {
 
     .contact-detail strong {
         overflow-wrap: anywhere;
+    }
+}
+
+@media (max-width: 768px) and (pointer: coarse) {
+    :where(button, input:not([type="checkbox"], [type="radio"]), textarea, select, [role="button"], nav a, .menu-list) {
+        min-block-size: 44px;
+    }
+
+    .hero-bio,
+    .section-subtitle,
+    .tool-desc,
+    .project-card-body .card-description {
+        font-size: 1rem;
+    }
+
+    .event-wrapper {
+        min-width: 44px;
+        min-height: 44px;
     }
 }
 

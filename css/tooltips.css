@@ -189,21 +189,15 @@ ul,
   }
 }
 
-/* Fallback for very small screens: horizontal swipe row */
+/* Wrap footer links on narrow screens. */
 @media (max-width: 420px) {
   .example-2 {
-    flex-wrap: nowrap;
-    /* no hacer varias filas */
+    width: 100%;
+    flex-wrap: wrap;
     justify-content: center;
-    overflow-x: auto;
-    /* scroll horizontal si no cabe */
-    -webkit-overflow-scrolling: touch;
-    padding: 0 8px;
-    gap: 16px;
-    scroll-snap-type: x mandatory;
-  }
-
-  .example-2 .icon-content {
-    scroll-snap-align: center;
+    overflow-x: visible;
+    padding: 0;
+    gap: 12px;
+    scroll-snap-type: none;
   }
 }
