@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-12-07T07:15:36.452815+00:00",
+    "generatedAt": "2026-12-27T18:08:51.089816+00:00",
     "source": "Google Sheets API",
-    "recordCount": 105
+    "recordCount": 146
   },
   "records": [
     {
@@ -248,44 +248,29 @@
     {
       "date": "2026-11-09",
       "type": "Land",
-      "recordCount": 3,
+      "recordCount": 1,
       "timedRecordCount": 1,
       "processingMinutes": 10.0,
       "overlappingStartCount": 0,
       "lateCorrections": 0.0,
       "lateErrors": 0.0,
-      "fQuantity": 5.0,
-      "plQuantity": 4.0,
+      "fQuantity": 1.0,
+      "plQuantity": 1.0,
       "apportionmentQ": 0.0,
       "lateApportionment": 0.0,
-      "changesPkgsWeightFreight": 16.0
-    },
-    {
-      "date": "2026-11-09",
-      "type": "Sea",
-      "recordCount": 1,
-      "timedRecordCount": 0,
-      "processingMinutes": 0.0,
-      "overlappingStartCount": 0,
-      "lateCorrections": 0.0,
-      "lateErrors": 0.0,
-      "fQuantity": 4.0,
-      "plQuantity": 2.0,
-      "apportionmentQ": 0.0,
-      "lateApportionment": 0.0,
-      "changesPkgsWeightFreight": 0.0
+      "changesPkgsWeightFreight": 2.0
     },
     {
       "date": "2026-11-10",
       "type": "Land",
-      "recordCount": 3,
+      "recordCount": 2,
       "timedRecordCount": 2,
       "processingMinutes": 71.0,
       "overlappingStartCount": 0,
       "lateCorrections": 0.0,
       "lateErrors": 0.0,
-      "fQuantity": 32.0,
-      "plQuantity": 10.0,
+      "fQuantity": 31.0,
+      "plQuantity": 9.0,
       "apportionmentQ": 0.0,
       "lateApportionment": 0.0,
       "changesPkgsWeightFreight": 23.0
@@ -355,8 +340,8 @@
       "type": "Land",
       "recordCount": 4,
       "timedRecordCount": 4,
-      "processingMinutes": 139.0,
-      "overlappingStartCount": 2,
+      "processingMinutes": 859.0,
+      "overlappingStartCount": 3,
       "lateCorrections": 0.0,
       "lateErrors": 0.0,
       "fQuantity": 36.0,
@@ -383,17 +368,17 @@
     {
       "date": "2026-11-18",
       "type": "Land",
-      "recordCount": 2,
+      "recordCount": 1,
       "timedRecordCount": 1,
       "processingMinutes": 10.0,
       "overlappingStartCount": 0,
       "lateCorrections": 0.0,
       "lateErrors": 0.0,
-      "fQuantity": 8.0,
-      "plQuantity": 5.0,
+      "fQuantity": 5.0,
+      "plQuantity": 2.0,
       "apportionmentQ": 0.0,
       "lateApportionment": 0.0,
-      "changesPkgsWeightFreight": 14.0
+      "changesPkgsWeightFreight": 6.0
     },
     {
       "date": "2026-11-18",
@@ -409,6 +394,201 @@
       "apportionmentQ": 0.0,
       "lateApportionment": 0.0,
       "changesPkgsWeightFreight": 12.0
+    },
+    {
+      "date": "2026-12-07",
+      "type": "Land",
+      "recordCount": 7,
+      "timedRecordCount": 7,
+      "processingMinutes": 136.0,
+      "overlappingStartCount": 2,
+      "lateCorrections": 0.0,
+      "lateErrors": 0.0,
+      "fQuantity": 34.0,
+      "plQuantity": 21.0,
+      "apportionmentQ": 5.0,
+      "lateApportionment": 0.0,
+      "changesPkgsWeightFreight": 25.0
+    },
+    {
+      "date": "2026-12-07",
+      "type": "Sea",
+      "recordCount": 4,
+      "timedRecordCount": 4,
+      "processingMinutes": 103.0,
+      "overlappingStartCount": 2,
+      "lateCorrections": 0.0,
+      "lateErrors": 0.0,
+      "fQuantity": 6.0,
+      "plQuantity": 4.0,
+      "apportionmentQ": 0.0,
+      "lateApportionment": 0.0,
+      "changesPkgsWeightFreight": 8.0
+    },
+    {
+      "date": "2026-12-09",
+      "type": "Land",
+      "recordCount": 2,
+      "timedRecordCount": 2,
+      "processingMinutes": 182.0,
+      "overlappingStartCount": 0,
+      "lateCorrections": 6.0,
+      "lateErrors": 0.0,
+      "fQuantity": 31.0,
+      "plQuantity": 15.0,
+      "apportionmentQ": 0.0,
+      "lateApportionment": 1.0,
+      "changesPkgsWeightFreight": 22.0
+    },
+    {
+      "date": "2026-12-10",
+      "type": "Land",
+      "recordCount": 3,
+      "timedRecordCount": 3,
+      "processingMinutes": 783.0,
+      "overlappingStartCount": 0,
+      "lateCorrections": 0.0,
+      "lateErrors": 0.0,
+      "fQuantity": 38.0,
+      "plQuantity": 20.0,
+      "apportionmentQ": 0.0,
+      "lateApportionment": 0.0,
+      "changesPkgsWeightFreight": 26.0
+    },
+    {
+      "date": "2026-12-10",
+      "type": "Sea",
+      "recordCount": 2,
+      "timedRecordCount": 2,
+      "processingMinutes": 56.0,
+      "overlappingStartCount": 1,
+      "lateCorrections": 0.0,
+      "lateErrors": 0.0,
+      "fQuantity": 5.0,
+      "plQuantity": 5.0,
+      "apportionmentQ": 0.0,
+      "lateApportionment": 0.0,
+      "changesPkgsWeightFreight": 16.0
+    },
+    {
+      "date": "2026-12-11",
+      "type": "Land",
+      "recordCount": 4,
+      "timedRecordCount": 4,
+      "processingMinutes": 1050.0,
+      "overlappingStartCount": 3,
+      "lateCorrections": 0.0,
+      "lateErrors": 0.0,
+      "fQuantity": 45.0,
+      "plQuantity": 21.0,
+      "apportionmentQ": 1.0,
+      "lateApportionment": 0.0,
+      "changesPkgsWeightFreight": 32.0
+    },
+    {
+      "date": "2026-12-12",
+      "type": "Land",
+      "recordCount": 1,
+      "timedRecordCount": 1,
+      "processingMinutes": 111.0,
+      "overlappingStartCount": 0,
+      "lateCorrections": 0.0,
+      "lateErrors": 0.0,
+      "fQuantity": 24.0,
+      "plQuantity": 13.0,
+      "apportionmentQ": 1.0,
+      "lateApportionment": 1.0,
+      "changesPkgsWeightFreight": 16.0
+    },
+    {
+      "date": "2026-12-14",
+      "type": "Land",
+      "recordCount": 3,
+      "timedRecordCount": 3,
+      "processingMinutes": 1614.0,
+      "overlappingStartCount": 1,
+      "lateCorrections": 1.0,
+      "lateErrors": 0.0,
+      "fQuantity": 48.0,
+      "plQuantity": 26.0,
+      "apportionmentQ": 2.0,
+      "lateApportionment": 0.0,
+      "changesPkgsWeightFreight": 34.0
+    },
+    {
+      "date": "2026-12-14",
+      "type": "Sea",
+      "recordCount": 1,
+      "timedRecordCount": 1,
+      "processingMinutes": 35.0,
+      "overlappingStartCount": 0,
+      "lateCorrections": 0.0,
+      "lateErrors": 0.0,
+      "fQuantity": 7.0,
+      "plQuantity": 4.0,
+      "apportionmentQ": 0.0,
+      "lateApportionment": 0.0,
+      "changesPkgsWeightFreight": 4.0
+    },
+    {
+      "date": "2026-12-15",
+      "type": "Land",
+      "recordCount": 8,
+      "timedRecordCount": 8,
+      "processingMinutes": 1777.0,
+      "overlappingStartCount": 5,
+      "lateCorrections": 1.0,
+      "lateErrors": 0.0,
+      "fQuantity": 65.0,
+      "plQuantity": 39.0,
+      "apportionmentQ": 0.0,
+      "lateApportionment": 0.0,
+      "changesPkgsWeightFreight": 106.0
+    },
+    {
+      "date": "2026-12-16",
+      "type": "Land",
+      "recordCount": 9,
+      "timedRecordCount": 9,
+      "processingMinutes": 283.0,
+      "overlappingStartCount": 9,
+      "lateCorrections": 1.0,
+      "lateErrors": 0.0,
+      "fQuantity": 56.0,
+      "plQuantity": 26.0,
+      "apportionmentQ": 5.0,
+      "lateApportionment": 1.0,
+      "changesPkgsWeightFreight": 71.0
+    },
+    {
+      "date": "2026-12-16",
+      "type": "Sea",
+      "recordCount": 1,
+      "timedRecordCount": 1,
+      "processingMinutes": 33.0,
+      "overlappingStartCount": 1,
+      "lateCorrections": 0.0,
+      "lateErrors": 0.0,
+      "fQuantity": 4.0,
+      "plQuantity": 2.0,
+      "apportionmentQ": 0.0,
+      "lateApportionment": 0.0,
+      "changesPkgsWeightFreight": 6.0
+    },
+    {
+      "date": "2026-12-22",
+      "type": "Land",
+      "recordCount": 1,
+      "timedRecordCount": 1,
+      "processingMinutes": 1042.0,
+      "overlappingStartCount": 0,
+      "lateCorrections": 0.0,
+      "lateErrors": 0.0,
+      "fQuantity": 37.0,
+      "plQuantity": 22.0,
+      "apportionmentQ": 3.0,
+      "lateApportionment": 0.0,
+      "changesPkgsWeightFreight": 70.0
     }
   ],
   "cases": [
@@ -1271,17 +1451,6 @@
     {
       "caseNumber": "Case 075",
       "date": "2026-11-09",
-      "type": "Sea",
-      "startMinute": 297.0,
-      "endMinute": null,
-      "durationMinutes": null,
-      "invoiceCount": 4.0,
-      "packingListCount": 2.0,
-      "overlapsWith": []
-    },
-    {
-      "caseNumber": "Case 076",
-      "date": "2026-11-09",
       "type": "Land",
       "startMinute": 305.0,
       "endMinute": 315.0,
@@ -1291,29 +1460,7 @@
       "overlapsWith": []
     },
     {
-      "caseNumber": "Case 077",
-      "date": "2026-11-09",
-      "type": "Land",
-      "startMinute": 520.0,
-      "endMinute": null,
-      "durationMinutes": null,
-      "invoiceCount": 3.0,
-      "packingListCount": 2.0,
-      "overlapsWith": []
-    },
-    {
-      "caseNumber": "Case 078",
-      "date": "2026-11-09",
-      "type": "Land",
-      "startMinute": 625.0,
-      "endMinute": null,
-      "durationMinutes": null,
-      "invoiceCount": 1.0,
-      "packingListCount": 1.0,
-      "overlapsWith": []
-    },
-    {
-      "caseNumber": "Case 079",
+      "caseNumber": "Case 076",
       "date": "2026-11-10",
       "type": "Land",
       "startMinute": 511.0,
@@ -1324,7 +1471,7 @@
       "overlapsWith": []
     },
     {
-      "caseNumber": "Case 080",
+      "caseNumber": "Case 077",
       "date": "2026-11-10",
       "type": "Land",
       "startMinute": 589.0,
@@ -1335,18 +1482,7 @@
       "overlapsWith": []
     },
     {
-      "caseNumber": "Case 081",
-      "date": "2026-11-10",
-      "type": "Land",
-      "startMinute": 628.0,
-      "endMinute": null,
-      "durationMinutes": null,
-      "invoiceCount": 1.0,
-      "packingListCount": 1.0,
-      "overlapsWith": []
-    },
-    {
-      "caseNumber": "Case 082",
+      "caseNumber": "Case 078",
       "date": "2026-11-11",
       "type": "Land",
       "startMinute": 100.0,
@@ -1355,12 +1491,12 @@
       "invoiceCount": 9.0,
       "packingListCount": 2.0,
       "overlapsWith": [
-        "Case 083",
-        "Case 084"
+        "Case 079",
+        "Case 080"
       ]
     },
     {
-      "caseNumber": "Case 083",
+      "caseNumber": "Case 079",
       "date": "2026-11-11",
       "type": "Land",
       "startMinute": 150.0,
@@ -1369,12 +1505,12 @@
       "invoiceCount": 6.0,
       "packingListCount": 3.0,
       "overlapsWith": [
-        "Case 082",
-        "Case 084"
+        "Case 078",
+        "Case 080"
       ]
     },
     {
-      "caseNumber": "Case 084",
+      "caseNumber": "Case 080",
       "date": "2026-11-11",
       "type": "Land",
       "startMinute": 240.0,
@@ -1383,12 +1519,12 @@
       "invoiceCount": 11.0,
       "packingListCount": 8.0,
       "overlapsWith": [
-        "Case 082",
-        "Case 083"
+        "Case 078",
+        "Case 079"
       ]
     },
     {
-      "caseNumber": "Case 085",
+      "caseNumber": "Case 081",
       "date": "2026-11-11",
       "type": "Land",
       "startMinute": 330.0,
@@ -1397,14 +1533,14 @@
       "invoiceCount": 1.0,
       "packingListCount": 1.0,
       "overlapsWith": [
-        "Case 086",
-        "Case 087",
-        "Case 088",
-        "Case 089"
+        "Case 082",
+        "Case 083",
+        "Case 084",
+        "Case 085"
       ]
     },
     {
-      "caseNumber": "Case 086",
+      "caseNumber": "Case 082",
       "date": "2026-11-11",
       "type": "Land",
       "startMinute": 330.0,
@@ -1413,14 +1549,14 @@
       "invoiceCount": 2.0,
       "packingListCount": 1.0,
       "overlapsWith": [
-        "Case 085",
-        "Case 087",
-        "Case 088",
-        "Case 089"
+        "Case 081",
+        "Case 083",
+        "Case 084",
+        "Case 085"
       ]
     },
     {
-      "caseNumber": "Case 087",
+      "caseNumber": "Case 083",
       "date": "2026-11-11",
       "type": "Land",
       "startMinute": 330.0,
@@ -1429,14 +1565,14 @@
       "invoiceCount": 2.0,
       "packingListCount": 1.0,
       "overlapsWith": [
-        "Case 085",
-        "Case 086",
-        "Case 088",
-        "Case 089"
+        "Case 081",
+        "Case 082",
+        "Case 084",
+        "Case 085"
       ]
     },
     {
-      "caseNumber": "Case 088",
+      "caseNumber": "Case 084",
       "date": "2026-11-11",
       "type": "Sea",
       "startMinute": 330.0,
@@ -1445,14 +1581,14 @@
       "invoiceCount": 2.0,
       "packingListCount": 1.0,
       "overlapsWith": [
-        "Case 085",
-        "Case 086",
-        "Case 087",
-        "Case 089"
+        "Case 081",
+        "Case 082",
+        "Case 083",
+        "Case 085"
       ]
     },
     {
-      "caseNumber": "Case 089",
+      "caseNumber": "Case 085",
       "date": "2026-11-11",
       "type": "Sea",
       "startMinute": 330.0,
@@ -1461,14 +1597,14 @@
       "invoiceCount": 2.0,
       "packingListCount": 2.0,
       "overlapsWith": [
-        "Case 085",
-        "Case 086",
-        "Case 087",
-        "Case 088"
+        "Case 081",
+        "Case 082",
+        "Case 083",
+        "Case 084"
       ]
     },
     {
-      "caseNumber": "Case 090",
+      "caseNumber": "Case 086",
       "date": "2026-11-11",
       "type": "Land",
       "startMinute": 518.0,
@@ -1479,7 +1615,7 @@
       "overlapsWith": []
     },
     {
-      "caseNumber": "Case 091",
+      "caseNumber": "Case 087",
       "date": "2026-11-11",
       "type": "Land",
       "startMinute": 543.0,
@@ -1490,7 +1626,7 @@
       "overlapsWith": []
     },
     {
-      "caseNumber": "Case 092",
+      "caseNumber": "Case 088",
       "date": "2026-11-12",
       "type": "Land",
       "startMinute": 490.0,
@@ -1501,7 +1637,7 @@
       "overlapsWith": []
     },
     {
-      "caseNumber": "Case 093",
+      "caseNumber": "Case 089",
       "date": "2026-11-12",
       "type": "Land",
       "startMinute": 530.0,
@@ -1512,7 +1648,7 @@
       "overlapsWith": []
     },
     {
-      "caseNumber": "Case 094",
+      "caseNumber": "Case 090",
       "date": "2026-11-13",
       "type": "Land",
       "startMinute": 250.0,
@@ -1523,7 +1659,7 @@
       "overlapsWith": []
     },
     {
-      "caseNumber": "Case 095",
+      "caseNumber": "Case 091",
       "date": "2026-11-13",
       "type": "Land",
       "startMinute": 710.0,
@@ -1534,18 +1670,22 @@
       "overlapsWith": []
     },
     {
-      "caseNumber": "Case 096",
+      "caseNumber": "Case 092",
       "date": "2026-11-16",
       "type": "Land",
       "startMinute": 90.0,
-      "endMinute": 120.0,
-      "durationMinutes": 30.0,
+      "endMinute": 840.0,
+      "durationMinutes": 750.0,
       "invoiceCount": 5.0,
       "packingListCount": 3.0,
-      "overlapsWith": []
+      "overlapsWith": [
+        "Case 093",
+        "Case 094",
+        "Case 095"
+      ]
     },
     {
-      "caseNumber": "Case 097",
+      "caseNumber": "Case 093",
       "date": "2026-11-16",
       "type": "Land",
       "startMinute": 520.0,
@@ -1554,11 +1694,12 @@
       "invoiceCount": 29.0,
       "packingListCount": 11.0,
       "overlapsWith": [
-        "Case 098"
+        "Case 092",
+        "Case 094"
       ]
     },
     {
-      "caseNumber": "Case 098",
+      "caseNumber": "Case 094",
       "date": "2026-11-16",
       "type": "Land",
       "startMinute": 590.0,
@@ -1567,12 +1708,13 @@
       "invoiceCount": 1.0,
       "packingListCount": 1.0,
       "overlapsWith": [
-        "Case 097",
-        "Case 099"
+        "Case 092",
+        "Case 093",
+        "Case 095"
       ]
     },
     {
-      "caseNumber": "Case 099",
+      "caseNumber": "Case 095",
       "date": "2026-11-16",
       "type": "Land",
       "startMinute": 608.0,
@@ -1581,11 +1723,12 @@
       "invoiceCount": 1.0,
       "packingListCount": 1.0,
       "overlapsWith": [
-        "Case 098"
+        "Case 092",
+        "Case 094"
       ]
     },
     {
-      "caseNumber": "Case 100",
+      "caseNumber": "Case 096",
       "date": "2026-11-17",
       "type": "Land",
       "startMinute": 490.0,
@@ -1596,7 +1739,7 @@
       "overlapsWith": []
     },
     {
-      "caseNumber": "Case 101",
+      "caseNumber": "Case 097",
       "date": "2026-11-17",
       "type": "Land",
       "startMinute": 506.0,
@@ -1607,7 +1750,7 @@
       "overlapsWith": []
     },
     {
-      "caseNumber": "Case 102",
+      "caseNumber": "Case 098",
       "date": "2026-11-18",
       "type": "Sea",
       "startMinute": 490.0,
@@ -1616,11 +1759,11 @@
       "invoiceCount": 2.0,
       "packingListCount": 1.0,
       "overlapsWith": [
-        "Case 103"
+        "Case 099"
       ]
     },
     {
-      "caseNumber": "Case 103",
+      "caseNumber": "Case 099",
       "date": "2026-11-18",
       "type": "Sea",
       "startMinute": 490.0,
@@ -1629,11 +1772,11 @@
       "invoiceCount": 7.0,
       "packingListCount": 5.0,
       "overlapsWith": [
-        "Case 102"
+        "Case 098"
       ]
     },
     {
-      "caseNumber": "Case 104",
+      "caseNumber": "Case 100",
       "date": "2026-11-18",
       "type": "Land",
       "startMinute": 537.0,
@@ -1644,14 +1787,609 @@
       "overlapsWith": []
     },
     {
-      "caseNumber": "Case 105",
-      "date": "2026-11-18",
+      "caseNumber": "Case 101",
+      "date": "2026-12-07",
       "type": "Land",
-      "startMinute": 700.0,
-      "endMinute": null,
-      "durationMinutes": null,
+      "startMinute": 65.0,
+      "endMinute": 90.0,
+      "durationMinutes": 25.0,
+      "invoiceCount": 6.0,
+      "packingListCount": 4.0,
+      "overlapsWith": []
+    },
+    {
+      "caseNumber": "Case 102",
+      "date": "2026-12-07",
+      "type": "Land",
+      "startMinute": 200.0,
+      "endMinute": 240.0,
+      "durationMinutes": 40.0,
+      "invoiceCount": 13.0,
+      "packingListCount": 8.0,
+      "overlapsWith": []
+    },
+    {
+      "caseNumber": "Case 103",
+      "date": "2026-12-07",
+      "type": "Sea",
+      "startMinute": 505.0,
+      "endMinute": 519.0,
+      "durationMinutes": 14.0,
+      "invoiceCount": 1.0,
+      "packingListCount": 1.0,
+      "overlapsWith": []
+    },
+    {
+      "caseNumber": "Case 104",
+      "date": "2026-12-07",
+      "type": "Sea",
+      "startMinute": 522.0,
+      "endMinute": 570.0,
+      "durationMinutes": 48.0,
+      "invoiceCount": 2.0,
+      "packingListCount": 1.0,
+      "overlapsWith": [
+        "Case 105",
+        "Case 106",
+        "Case 107"
+      ]
+    },
+    {
+      "caseNumber": "Case 105",
+      "date": "2026-12-07",
+      "type": "Sea",
+      "startMinute": 538.0,
+      "endMinute": 570.0,
+      "durationMinutes": 32.0,
+      "invoiceCount": 2.0,
+      "packingListCount": 1.0,
+      "overlapsWith": [
+        "Case 104",
+        "Case 106",
+        "Case 107"
+      ]
+    },
+    {
+      "caseNumber": "Case 106",
+      "date": "2026-12-07",
+      "type": "Sea",
+      "startMinute": 543.0,
+      "endMinute": 552.0,
+      "durationMinutes": 9.0,
+      "invoiceCount": 1.0,
+      "packingListCount": 1.0,
+      "overlapsWith": [
+        "Case 104",
+        "Case 105"
+      ]
+    },
+    {
+      "caseNumber": "Case 107",
+      "date": "2026-12-07",
+      "type": "Land",
+      "startMinute": 555.0,
+      "endMinute": 570.0,
+      "durationMinutes": 15.0,
       "invoiceCount": 3.0,
       "packingListCount": 3.0,
+      "overlapsWith": [
+        "Case 104",
+        "Case 105"
+      ]
+    },
+    {
+      "caseNumber": "Case 108",
+      "date": "2026-12-07",
+      "type": "Land",
+      "startMinute": 576.0,
+      "endMinute": 589.0,
+      "durationMinutes": 13.0,
+      "invoiceCount": 4.0,
+      "packingListCount": 1.0,
+      "overlapsWith": [
+        "Case 109"
+      ]
+    },
+    {
+      "caseNumber": "Case 109",
+      "date": "2026-12-07",
+      "type": "Land",
+      "startMinute": 578.0,
+      "endMinute": 594.0,
+      "durationMinutes": 16.0,
+      "invoiceCount": 2.0,
+      "packingListCount": 2.0,
+      "overlapsWith": [
+        "Case 108"
+      ]
+    },
+    {
+      "caseNumber": "Case 110",
+      "date": "2026-12-07",
+      "type": "Land",
+      "startMinute": 631.0,
+      "endMinute": 646.0,
+      "durationMinutes": 15.0,
+      "invoiceCount": 5.0,
+      "packingListCount": 2.0,
+      "overlapsWith": []
+    },
+    {
+      "caseNumber": "Case 111",
+      "date": "2026-12-07",
+      "type": "Land",
+      "startMinute": 685.0,
+      "endMinute": 697.0,
+      "durationMinutes": 12.0,
+      "invoiceCount": 1.0,
+      "packingListCount": 1.0,
+      "overlapsWith": []
+    },
+    {
+      "caseNumber": "Case 112",
+      "date": "2026-12-09",
+      "type": "Land",
+      "startMinute": 480.0,
+      "endMinute": 507.0,
+      "durationMinutes": 27.0,
+      "invoiceCount": 6.0,
+      "packingListCount": 4.0,
+      "overlapsWith": []
+    },
+    {
+      "caseNumber": "Case 113",
+      "date": "2026-12-09",
+      "type": "Land",
+      "startMinute": 805.0,
+      "endMinute": 960.0,
+      "durationMinutes": 155.0,
+      "invoiceCount": 25.0,
+      "packingListCount": 11.0,
+      "overlapsWith": []
+    },
+    {
+      "caseNumber": "Case 114",
+      "date": "2026-12-10",
+      "type": "Sea",
+      "startMinute": 511.0,
+      "endMinute": 547.0,
+      "durationMinutes": 36.0,
+      "invoiceCount": 3.0,
+      "packingListCount": 3.0,
+      "overlapsWith": [
+        "Case 115"
+      ]
+    },
+    {
+      "caseNumber": "Case 115",
+      "date": "2026-12-10",
+      "type": "Sea",
+      "startMinute": 527.0,
+      "endMinute": 547.0,
+      "durationMinutes": 20.0,
+      "invoiceCount": 2.0,
+      "packingListCount": 2.0,
+      "overlapsWith": [
+        "Case 114"
+      ]
+    },
+    {
+      "caseNumber": "Case 116",
+      "date": "2026-12-10",
+      "type": "Land",
+      "startMinute": 710.0,
+      "endMinute": 750.0,
+      "durationMinutes": 40.0,
+      "invoiceCount": 6.0,
+      "packingListCount": 5.0,
+      "overlapsWith": []
+    },
+    {
+      "caseNumber": "Case 117",
+      "date": "2026-12-10",
+      "type": "Land",
+      "startMinute": 862.0,
+      "endMinute": 862.0,
+      "durationMinutes": 0.0,
+      "invoiceCount": 21.0,
+      "packingListCount": 10.0,
+      "overlapsWith": []
+    },
+    {
+      "caseNumber": "Case 118",
+      "date": "2026-12-10",
+      "type": "Land",
+      "startMinute": 875.0,
+      "endMinute": 178.0,
+      "durationMinutes": 743.0,
+      "invoiceCount": 11.0,
+      "packingListCount": 5.0,
+      "overlapsWith": []
+    },
+    {
+      "caseNumber": "Case 119",
+      "date": "2026-12-11",
+      "type": "Land",
+      "startMinute": 212.0,
+      "endMinute": 945.0,
+      "durationMinutes": 733.0,
+      "invoiceCount": 6.0,
+      "packingListCount": 2.0,
+      "overlapsWith": [
+        "Case 120",
+        "Case 121",
+        "Case 122"
+      ]
+    },
+    {
+      "caseNumber": "Case 120",
+      "date": "2026-12-11",
+      "type": "Land",
+      "startMinute": 540.0,
+      "endMinute": 578.0,
+      "durationMinutes": 38.0,
+      "invoiceCount": 6.0,
+      "packingListCount": 5.0,
+      "overlapsWith": [
+        "Case 119"
+      ]
+    },
+    {
+      "caseNumber": "Case 121",
+      "date": "2026-12-11",
+      "type": "Land",
+      "startMinute": 580.0,
+      "endMinute": 710.0,
+      "durationMinutes": 130.0,
+      "invoiceCount": 8.0,
+      "packingListCount": 3.0,
+      "overlapsWith": [
+        "Case 119",
+        "Case 122"
+      ]
+    },
+    {
+      "caseNumber": "Case 122",
+      "date": "2026-12-11",
+      "type": "Land",
+      "startMinute": 585.0,
+      "endMinute": 734.0,
+      "durationMinutes": 149.0,
+      "invoiceCount": 25.0,
+      "packingListCount": 11.0,
+      "overlapsWith": [
+        "Case 119",
+        "Case 121"
+      ]
+    },
+    {
+      "caseNumber": "Case 123",
+      "date": "2026-12-12",
+      "type": "Land",
+      "startMinute": 510.0,
+      "endMinute": 621.0,
+      "durationMinutes": 111.0,
+      "invoiceCount": 24.0,
+      "packingListCount": 13.0,
+      "overlapsWith": []
+    },
+    {
+      "caseNumber": "Case 124",
+      "date": "2026-12-14",
+      "type": "Land",
+      "startMinute": 225.0,
+      "endMinute": 380.0,
+      "durationMinutes": 155.0,
+      "invoiceCount": 29.0,
+      "packingListCount": 22.0,
+      "overlapsWith": []
+    },
+    {
+      "caseNumber": "Case 125",
+      "date": "2026-12-14",
+      "type": "Sea",
+      "startMinute": 510.0,
+      "endMinute": 545.0,
+      "durationMinutes": 35.0,
+      "invoiceCount": 7.0,
+      "packingListCount": 4.0,
+      "overlapsWith": []
+    },
+    {
+      "caseNumber": "Case 126",
+      "date": "2026-12-14",
+      "type": "Land",
+      "startMinute": 600.0,
+      "endMinute": 597.0,
+      "durationMinutes": 1437.0,
+      "invoiceCount": 9.0,
+      "packingListCount": 2.0,
+      "overlapsWith": [
+        "Case 127",
+        "Case 128"
+      ]
+    },
+    {
+      "caseNumber": "Case 127",
+      "date": "2026-12-14",
+      "type": "Land",
+      "startMinute": 603.0,
+      "endMinute": 625.0,
+      "durationMinutes": 22.0,
+      "invoiceCount": 10.0,
+      "packingListCount": 2.0,
+      "overlapsWith": [
+        "Case 126"
+      ]
+    },
+    {
+      "caseNumber": "Case 128",
+      "date": "2026-12-15",
+      "type": "Land",
+      "startMinute": 540.0,
+      "endMinute": 593.0,
+      "durationMinutes": 53.0,
+      "invoiceCount": 17.0,
+      "packingListCount": 12.0,
+      "overlapsWith": [
+        "Case 126"
+      ]
+    },
+    {
+      "caseNumber": "Case 129",
+      "date": "2026-12-15",
+      "type": "Land",
+      "startMinute": 600.0,
+      "endMinute": 715.0,
+      "durationMinutes": 115.0,
+      "invoiceCount": 14.0,
+      "packingListCount": 10.0,
+      "overlapsWith": []
+    },
+    {
+      "caseNumber": "Case 130",
+      "date": "2026-12-15",
+      "type": "Land",
+      "startMinute": 720.0,
+      "endMinute": 748.0,
+      "durationMinutes": 28.0,
+      "invoiceCount": 3.0,
+      "packingListCount": 2.0,
+      "overlapsWith": []
+    },
+    {
+      "caseNumber": "Case 131",
+      "date": "2026-12-15",
+      "type": "Land",
+      "startMinute": 846.0,
+      "endMinute": 860.0,
+      "durationMinutes": 14.0,
+      "invoiceCount": 3.0,
+      "packingListCount": 3.0,
+      "overlapsWith": [
+        "Case 132"
+      ]
+    },
+    {
+      "caseNumber": "Case 132",
+      "date": "2026-12-15",
+      "type": "Land",
+      "startMinute": 854.0,
+      "endMinute": 843.0,
+      "durationMinutes": 1429.0,
+      "invoiceCount": 5.0,
+      "packingListCount": 2.0,
+      "overlapsWith": [
+        "Case 131",
+        "Case 133",
+        "Case 134",
+        "Case 135",
+        "Case 136",
+        "Case 137",
+        "Case 138",
+        "Case 139",
+        "Case 140",
+        "Case 141",
+        "Case 142",
+        "Case 143",
+        "Case 144",
+        "Case 145"
+      ]
+    },
+    {
+      "caseNumber": "Case 133",
+      "date": "2026-12-15",
+      "type": "Land",
+      "startMinute": 864.0,
+      "endMinute": 958.0,
+      "durationMinutes": 94.0,
+      "invoiceCount": 9.0,
+      "packingListCount": 4.0,
+      "overlapsWith": [
+        "Case 132",
+        "Case 134",
+        "Case 135"
+      ]
+    },
+    {
+      "caseNumber": "Case 134",
+      "date": "2026-12-15",
+      "type": "Land",
+      "startMinute": 918.0,
+      "endMinute": 950.0,
+      "durationMinutes": 32.0,
+      "invoiceCount": 10.0,
+      "packingListCount": 4.0,
+      "overlapsWith": [
+        "Case 132",
+        "Case 133"
+      ]
+    },
+    {
+      "caseNumber": "Case 135",
+      "date": "2026-12-15",
+      "type": "Land",
+      "startMinute": 952.0,
+      "endMinute": 964.0,
+      "durationMinutes": 12.0,
+      "invoiceCount": 4.0,
+      "packingListCount": 2.0,
+      "overlapsWith": [
+        "Case 132",
+        "Case 133"
+      ]
+    },
+    {
+      "caseNumber": "Case 136",
+      "date": "2026-12-16",
+      "type": "Land",
+      "startMinute": 120.0,
+      "endMinute": 133.0,
+      "durationMinutes": 13.0,
+      "invoiceCount": 2.0,
+      "packingListCount": 1.0,
+      "overlapsWith": [
+        "Case 132"
+      ]
+    },
+    {
+      "caseNumber": "Case 137",
+      "date": "2026-12-16",
+      "type": "Land",
+      "startMinute": 490.0,
+      "endMinute": 518.0,
+      "durationMinutes": 28.0,
+      "invoiceCount": 8.0,
+      "packingListCount": 3.0,
+      "overlapsWith": [
+        "Case 132",
+        "Case 138"
+      ]
+    },
+    {
+      "caseNumber": "Case 138",
+      "date": "2026-12-16",
+      "type": "Sea",
+      "startMinute": 490.0,
+      "endMinute": 523.0,
+      "durationMinutes": 33.0,
+      "invoiceCount": 4.0,
+      "packingListCount": 2.0,
+      "overlapsWith": [
+        "Case 132",
+        "Case 137",
+        "Case 139"
+      ]
+    },
+    {
+      "caseNumber": "Case 139",
+      "date": "2026-12-16",
+      "type": "Land",
+      "startMinute": 520.0,
+      "endMinute": 536.0,
+      "durationMinutes": 16.0,
+      "invoiceCount": 5.0,
+      "packingListCount": 1.0,
+      "overlapsWith": [
+        "Case 132",
+        "Case 138",
+        "Case 140"
+      ]
+    },
+    {
+      "caseNumber": "Case 140",
+      "date": "2026-12-16",
+      "type": "Land",
+      "startMinute": 525.0,
+      "endMinute": 560.0,
+      "durationMinutes": 35.0,
+      "invoiceCount": 8.0,
+      "packingListCount": 7.0,
+      "overlapsWith": [
+        "Case 132",
+        "Case 139",
+        "Case 141"
+      ]
+    },
+    {
+      "caseNumber": "Case 141",
+      "date": "2026-12-16",
+      "type": "Land",
+      "startMinute": 540.0,
+      "endMinute": 594.0,
+      "durationMinutes": 54.0,
+      "invoiceCount": 22.0,
+      "packingListCount": 4.0,
+      "overlapsWith": [
+        "Case 132",
+        "Case 140",
+        "Case 142"
+      ]
+    },
+    {
+      "caseNumber": "Case 142",
+      "date": "2026-12-16",
+      "type": "Land",
+      "startMinute": 564.0,
+      "endMinute": 574.0,
+      "durationMinutes": 10.0,
+      "invoiceCount": 2.0,
+      "packingListCount": 2.0,
+      "overlapsWith": [
+        "Case 132",
+        "Case 141"
+      ]
+    },
+    {
+      "caseNumber": "Case 143",
+      "date": "2026-12-16",
+      "type": "Land",
+      "startMinute": 596.0,
+      "endMinute": 609.0,
+      "durationMinutes": 13.0,
+      "invoiceCount": 2.0,
+      "packingListCount": 1.0,
+      "overlapsWith": [
+        "Case 132"
+      ]
+    },
+    {
+      "caseNumber": "Case 144",
+      "date": "2026-12-16",
+      "type": "Land",
+      "startMinute": 615.0,
+      "endMinute": 708.0,
+      "durationMinutes": 93.0,
+      "invoiceCount": 5.0,
+      "packingListCount": 5.0,
+      "overlapsWith": [
+        "Case 132",
+        "Case 145"
+      ]
+    },
+    {
+      "caseNumber": "Case 145",
+      "date": "2026-12-16",
+      "type": "Land",
+      "startMinute": 705.0,
+      "endMinute": 726.0,
+      "durationMinutes": 21.0,
+      "invoiceCount": 2.0,
+      "packingListCount": 2.0,
+      "overlapsWith": [
+        "Case 132",
+        "Case 144"
+      ]
+    },
+    {
+      "caseNumber": "Case 146",
+      "date": "2026-12-22",
+      "type": "Land",
+      "startMinute": 710.0,
+      "endMinute": 312.0,
+      "durationMinutes": 1042.0,
+      "invoiceCount": 37.0,
+      "packingListCount": 22.0,
       "overlapsWith": []
     }
   ]

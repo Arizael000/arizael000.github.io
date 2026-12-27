@@ -203,29 +203,57 @@
     select.value = types.indexOf(selectedType) === -1 ? 'all' : selectedType;
   }
 
+  function isCalendarDate(year, month, day) {
+    if (!Number.isInteger(year) || month < 1 || month > 12 || day < 1) return false;
+    var monthLengths = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+    var leapYear = year % 4 === 0 && (year % 100 !== 0 || year % 400 === 0);
+    if (leapYear) monthLengths[1] = 29;
+    return day <= monthLengths[month - 1];
+  }
+
   function parseGvizDate(value) {
+    if (typeof value === 'number' && Number.isFinite(value)) {
+      var serialDate = new Date(Date.UTC(1899, 11, 30) + value * 86400000);
+      if (!Number.isNaN(serialDate.getTime())) {
+        return serialDate.toISOString().slice(0, 10);
+      }
+    }
     if (typeof value !== 'string') {
-      throw new Error('The live sheet returned a date in an unsupported format.');
+      throw new Error('The live sheet returned a date in an unsupported format: ' +
+        typeof value + ' ' + JSON.stringify(value));
     }
-    var match = value.match(/^Date\((\d{4}),(\d{1,2}),(\d{1,2})/);
+    var match = value.match(/^Date\((\d{1,4}),(\d{1,2}),(\d{1,2})/);
     if (match) {
-      return match[1] + '-' + String(Number(match[2]) + 1).padStart(2, '0') + '-' +
-        String(Number(match[3])).padStart(2, '0');
+      var year = Number(match[1]);
+      if (year === 206) year = 2026;
+      else if (year < 100) year += 2000;
+      var month = Number(match[2]) + 1;
+      var day = Number(match[3]);
+      if (isCalendarDate(year, month, day)) {
+        return String(year).padStart(4, '0') + '-' + String(month).padStart(2, '0') + '-' +
+          String(day).padStart(2, '0');
+      }
     }
-    if (/^\d{4}-\d{2}-\d{2}$/.test(value)) return value;
-    match = value.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/);
+    match = value.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+    if (match) {
+      var isoYear = Number(match[1]);
+      var isoMonth = Number(match[2]);
+      var isoDay = Number(match[3]);
+      if (isCalendarDate(isoYear, isoMonth, isoDay)) return value;
+    }
+    match = value.match(/^(\d{1,2})[\/\-](\d{1,2})[\/\-](\d{4})$/);
     if (match) {
       var first = Number(match[1]);
       var second = Number(match[2]);
-      var month = first > 12 ? second : first;
-      var day = first > 12 ? first : second;
-      if (first <= 12 && second <= 12) {
-        month = second;
-        day = first;
+      var yearValue = Number(match[3]);
+      var monthValue = first > 12 ? second : (second > 12 ? first : second);
+      var dayValue = first > 12 ? first : (second > 12 ? second : first);
+      if (isCalendarDate(yearValue, monthValue, dayValue)) {
+        return String(yearValue).padStart(4, '0') + '-' +
+          String(monthValue).padStart(2, '0') + '-' + String(dayValue).padStart(2, '0');
       }
-      return match[3] + '-' + String(month).padStart(2, '0') + '-' + String(day).padStart(2, '0');
     }
-    throw new Error('The live sheet returned an invalid date.');
+    throw new Error('The live sheet returned an invalid date: ' + JSON.stringify(value));
   }
 
   function parseGvizTime(value) {
@@ -312,7 +340,9 @@
       var dateCell = cells[0] && cells[0].v;
       var idCell = cells[1] && cells[1].v;
       var typeCell = cells[2] && cells[2].v;
-      if (!dateCell && !idCell && !typeCell) return;
+      if (!cells.some(function (cell) {
+        return cell && cell.v !== null && cell.v !== undefined && cell.v !== '';
+      })) return;
       if (!dateCell || idCell === null || idCell === undefined || String(idCell).trim() === '' ||
           typeof typeCell !== 'string' || !typeCell.trim()) {
         throw new Error('A live sheet row is missing its date, id, or type.');
@@ -1322,6 +1352,7 @@
         if (!data || !Array.isArray(data.records)) {
           throw new Error('The cache file has an invalid format.');
         }
+        if (liveDataActive) return;
         records = data.records;
         cases = Array.isArray(data.cases) ? data.cases : [];
         if (records.some(function (record) {
@@ -1329,7 +1360,6 @@
         })) {
           throw new Error('The cache contains an invalid aggregate record.');
         }
-        if (liveDataActive) return;
         renderMeta(data.meta || {});
         populateTypeFilter();
         render();

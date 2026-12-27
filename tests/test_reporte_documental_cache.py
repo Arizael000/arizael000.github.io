@@ -61,9 +61,14 @@ class ReporteDocumentalCacheTests(unittest.TestCase):
 
     def test_parses_gviz_dates_and_times(self):
         self.assertEqual(parse_date("Date(2026,9,20)"), "2026-10-20")
+        self.assertEqual(parse_date("Date(206,11,7)"), "2026-12-07")
         self.assertIsNone(parse_time("Date(1899,11,30)"))
         self.assertEqual(time_minutes("Date(1899,11,30,0,0,0)"), 0)
         self.assertEqual(time_minutes("Date(1899,11,30,9,30,0)"), 570)
+
+    def test_refuses_to_build_an_empty_cache(self):
+        with self.assertRaisesRegex(ValueError, "no valid data records"):
+            build_cache([HEADERS])
 
     def test_parses_gviz_query_response(self):
         response = (

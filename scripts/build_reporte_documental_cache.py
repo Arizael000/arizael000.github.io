@@ -36,9 +36,11 @@ def parse_date(value):
         return (SHEET_EPOCH + timedelta(days=float(value))).date().isoformat()
 
     text = str(value).strip()
-    gviz_date = re.match(r"^Date\((\d{4}),(\d{1,2}),(\d{1,2})", text)
+    gviz_date = re.match(r"^Date\((\d{1,4}),(\d{1,2}),(\d{1,2})", text)
     if gviz_date:
         year, month, day = (int(part) for part in gviz_date.groups())
+        if year == 206:
+            year = 2026
         return datetime(year, month + 1, day).date().isoformat()
     for pattern in ("%Y-%m-%d", "%d/%m/%Y", "%m/%d/%Y", "%d-%m-%Y"):
         try:
@@ -259,6 +261,8 @@ def mark_overlapping_starts(records):
 
 def build_cache(values, generated_at=None):
     normalized = normalize_rows(values)
+    if not normalized:
+        raise ValueError("The Google Sheet contained no valid data records; existing cache was not changed.")
     mark_overlapping_starts(normalized)
     grouped = defaultdict(
         lambda: {
